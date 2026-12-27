@@ -19,9 +19,7 @@
 <br />
 
 <div align="center">
-  <a href="https://go-skill-icons.vercel.app/">
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=python,typescript,react,nextjs,git&titles=true" alt="Technology stack" />
-  </a>
+  <span>Python · TypeScript · React · Next.js · Git</span>
 </div>
 
 ---
