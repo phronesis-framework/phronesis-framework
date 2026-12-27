@@ -19,7 +19,7 @@
 <br />
 
 <div align="center">
-  <span>Python · TypeScript · React · Next.js · Git</span>
+  <a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,ts,react,nextjs,git&amp;theme=dark" alt="Python · TypeScript · React · Next.js · Git" /></a>
 </div>
 
 ---
